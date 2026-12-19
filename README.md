@@ -55,13 +55,18 @@ vLLM 语境：`--enable-prefix-caching`（默认开）、`--block-size`、量化
 
 ## 🔗 系列导航
 
-| 集数 | 内容 | 仓库/视频 |
+| 集 | 主题 | 仓库 |
 |---|---|---|
-| 第一集 | 双模型智能分流：老 1060 当前台，简单题快 3.6 倍 | [local-ai-smart-router](https://github.com/cx08080088/local-ai-smart-router) |
-| 第二集（本仓库） | 主力机调优实录：35→71 tok/s + 缓存 93.9% | 本仓库 |
-| 第三集 | ComfyUI 出图不炸显存：8G 卡实战，页面提速 20s→3.47s | [local-comfyui-pack](https://github.com/cx08080088/local-comfyui-pack) |
-| 第四集 | 自建聊天 APP：你的聊天记录只属于你（Node + Socket.IO 实时 IM） | [freechat-selfhosted](https://github.com/cx08080088/freechat-selfhosted) |
-| 下一集 | 给老婆做的减脂 APP · 一套代码跑 5 端 | 敬请关注 |
+| EP1 | 老显卡给大模型当前台（分流提速 3.6×） | [local-ai-smart-router](https://github.com/cx08080088/local-ai-smart-router) |
+| **EP2** | **主力机调优实录（35→71 tok/s）（本仓库）** | 本仓库 |
+| EP3 | ComfyUI 出图不炸显存（8G 卡） | [local-comfyui-pack](https://github.com/cx08080088/local-comfyui-pack) |
+| EP4 | 自建聊天 APP | [freechat-selfhosted](https://github.com/cx08080088/freechat-selfhosted) |
+| EP5 | 给老婆做的减脂 APP · 一套代码跑 5 端 | [chili-fatloss-app](https://github.com/cx08080088/chili-fatloss-app) |
+| EP6 | 自托管文件盘，替代网盘 | [self-hosted-file-manager](https://github.com/cx08080088/self-hosted-file-manager) |
+| EP7 | 律所数字化 · 线索到立案全流程 | [legal-assistant-stack](https://github.com/cx08080088/legal-assistant-stack) |
+| EP8 | 闲鱼运营 · 自己当老板 | [xianyu-ops-lab](https://github.com/cx08080088/xianyu-ops-lab) |
+| EP9 | 自己搭建私域直播平台 | [private-live-stack](https://github.com/cx08080088/private-live-stack) |
+| EP10 | 灵貂网络 · 赋能企业 | [lynferret-enterprise](https://github.com/cx08080088/lynferret-enterprise) |
 
 ## 📜 License
 
