@@ -59,7 +59,8 @@ vLLM 语境：`--enable-prefix-caching`（默认开）、`--block-size`、量化
 |---|---|---|
 | 第一集 | 双模型智能分流：老 1060 当前台，简单题快 3.6 倍 | [local-ai-smart-router](https://github.com/cx08080088/local-ai-smart-router) |
 | 第二集（本仓库） | 主力机调优实录：35→71 tok/s + 缓存 93.9% | 本仓库 |
-| 第三集（计划） | prompt 压缩实测：中文场景的坑与收益 | 敬请关注 |
+| **第三集** | **ComfyUI 出图不炸显存：8G 卡实战，页面提速 20s→3.47s** | [local-comfyui-pack](https://github.com/cx08080088/local-comfyui-pack) |
+| 下一集 | 自建文件盘，告别网盘 | 敬请关注 |
 
 ## 📜 License
 
